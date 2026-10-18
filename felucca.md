@@ -18,6 +18,8 @@ permalink: /felucca.html
 
 <div class="shots"><figure><img src="assets/felucca/panel.png" alt="The FM-1 panel as drawn by Felucca's browser version" style="width:520px"><figcaption>The panel: four knobs on the left, KNOB 1–4 on the right, and the 12 buttons. The browser version draws the keys as two rows.</figcaption></figure></div>
 
+> **Status (18 Oct 2026):** Felucca's author [stepped back from active development](https://github.com/hugelton/Felucca#maintenance-notice) on 16 October to work on new instruments and music. Felucca stays available with occasional maintenance, but new features and issue answers aren't guaranteed. 1.6.1 works well, and everything here still applies. Forks such as [SLOOP](sloop.html) are actively developed.
+
 ## 1. Four rules that explain most of it
 
 1. **Tap a button for its page, and tap it again for the next page.** HOME, for example, cycles through HOME → MIXER → CLOCK. The bottom-right corner of the screen shows where you are, such as "MIXER 1/2".

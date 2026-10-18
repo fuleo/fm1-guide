@@ -18,6 +18,8 @@ Ten recipes for when the basics feel easy: patterns that change on their own, pe
 >
 > **Version:** Felucca **1.6.1**. Every recipe was run step by step in [Felucca in your browser](https://hugelton.github.io/Felucca/webapp/try/), the same firmware compiled for the web, and the screenshots come from those runs. Recipe 10's USB parts need a real FM-1 and are taken from the [official manual](https://github.com/hugelton/Felucca/wiki/Features).
 
+> **Status (18 Oct 2026):** Felucca's author [stepped back from active development](https://github.com/hugelton/Felucca#maintenance-notice) on 16 October to work on new instruments and music. Felucca stays available with occasional maintenance, but new features and issue answers aren't guaranteed. 1.6.1 works well, and everything here still applies. Forks such as [SLOOP](sloop.html) are actively developed.
+
 **Two tricks that help with every recipe:**
 - **Double-tap a layer button** (SEQ, GLO, FX, EDIT, REC, SCL) to keep its layer open, so you don't need a hand holding it.
 - **Hold SAVE to undo.** Almost everything here is one undo.

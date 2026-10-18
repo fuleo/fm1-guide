@@ -23,7 +23,7 @@ title: Home
 Practical, tested guides for the **M-VAVE FM-1** pocket synth. They cover the free **Felucca** firmware, the stock firmware, and updating it all from **Linux**. Every step was tried on a real FM-1 or in an emulator running the real firmware, and the screenshots are real screens.
 
 <div class="tl-embed" markdown="0"><iframe id="tlframe" src="timeline.html?embed=1" title="The FM-1 Story: an animated 3D timeline. Click to play it full screen with sound." loading="lazy" allow="fullscreen; autoplay" allowfullscreen></iframe></div>
-<p class="tl-cap"><b>The FM-1 Story</b>, a 3D timeline: 38 milestones from June to October 2026, with an FM soundtrack made live in your browser. <b>Click it</b> to play it full screen, or <a href="timeline.html">open it on its own page →</a></p>
+<p class="tl-cap"><b>The FM-1 Story</b>, a 3D timeline: 46 milestones from June to October 2026, with an FM soundtrack made live in your browser. <b>Click it</b> to play it full screen, or <a href="timeline.html">open it on its own page →</a></p>
 <script>
 (function(){ var f = document.getElementById("tlframe"); if (!f || !("IntersectionObserver" in window)) return;
   new IntersectionObserver(function(es){ es.forEach(function(e){ try { f.contentWindow.postMessage({ fm1tl: "vis", v: e.isIntersecting }, "*"); } catch (x) {} }); }, { threshold: 0.05 }).observe(f);
@@ -41,7 +41,7 @@ Practical, tested guides for the **M-VAVE FM-1** pocket synth. They cover the fr
 
 ## Felucca (custom firmware, free)
 
-[Felucca](https://github.com/hugelton/Felucca) by Hügelton Instruments turns the FM-1 into a **4-track synth and sequencer** with 13 sound engines, songs, effects and MIDI. These guides are written for **1.6.1**.
+[Felucca](https://github.com/hugelton/Felucca) by Hügelton Instruments turns the FM-1 into a **4-track synth and sequencer** with 13 sound engines, songs, effects and MIDI. These guides are written for **1.6.1**. Felucca's author [stepped back from active development](https://github.com/hugelton/Felucca#maintenance-notice) on 16 October 2026, so 1.6.1 may stay the current version for a while.
 
 <div class="cards">
 <a class="card" href="felucca.html" style="text-decoration:none;color:inherit"><img src="assets/felucca/drum-beat.png" alt="Drum grid"><h3>Felucca for beginners →</h3><p>The four rules behind the buttons, then a first sound, beat and melody, mixing, saving projects, and building a song with a lane per track. 24 screenshots.</p></a>
@@ -96,21 +96,23 @@ Earlier versions:
 
 ## The custom firmware scene
 
-The FM-1's update path is open, so more than 30 community firmwares appeared in October 2026. The best known, as of **16 October 2026**:
+The FM-1's update path is open, and since 14 October 2026 M-VAVE itself publishes an [official open firmware](https://github.com/m-vave/fm1_open) and a [browser workbench](https://open.m-vave.com/fm1-workbench). Forty-plus community firmwares and ports exist. The best known, as of **18 October 2026**:
 
 | Firmware | Latest | What it is | Source |
 |---|---|---|---|
-| [SLOOP](https://github.com/isod89/sloop-fm1) | 2.7 | live 4-track groovebox (3 synths + drums), built on Felucca | open, GPL-3.0 |
-| [Felucca](https://github.com/hugelton/Felucca) | 1.6.1 | multi-engine 4-track synth and sequencer, the base of most others | open, GPL-3.0 |
+| [SLOOP](https://github.com/isod89/sloop-fm1) | 2.7.1 | live 4-track groovebox (3 synths + drums), built on Felucca. [Our tutorial](sloop.html) | open, GPL-3.0 |
+| [Felucca](https://github.com/hugelton/Felucca) | 1.6.1 | multi-engine 4-track synth and sequencer, the base of most others. Its author [stepped back](https://github.com/hugelton/Felucca#maintenance-notice) on 16 Oct: occasional maintenance only | open, GPL-3.0 |
+| [FM1 Open](https://github.com/m-vave/fm1_open) (M-VAVE) | V13 | M-VAVE's official open firmware: 8 tracks, 8 sample slots, an SDK | GPL app + binary engine SDK |
 | [X0X](https://github.com/charlesvestal/fm1-x0x) | 1.1.0 | 909, 808 and two 303s, ReBirth-style | open, GPL-3.0 |
-| [Melodee](https://github.com/keremimo/melodee) | 1.4.1 | Felucca-family synth | open |
+| [Melodee](https://github.com/keremimo/melodee) | 1.4.3 | Felucca-family synth, now with chord strums | open, GPL-3.0 |
+| [OberVave](https://github.com/zvenson/obervave) | 1.3 | an Oberheim-style 8-voice polysynth (FM-1 and SMK-37) | open |
 | [FoMni](https://github.com/charlesvestal/fm1-fomni) | 0.4 | Omnichord-style: strum the white keys, chords on the black | open, GPL-3.0 |
-| [Jangada](https://github.com/zednaked/jangada) | 1.0 | virtual-analog synth with a mod matrix and drones | open, GPL-3.0 |
-| [zp12](https://github.com/zvenson/zp12) | 2.1 | SP-12-style sampling drum machine | open, GPL-3.0 |
+| [Jangada](https://github.com/zednaked/jangada) | 1.0.1 | virtual-analog synth with a mod matrix and drones | open, GPL-3.0 |
+| [zp12](https://github.com/zvenson/zp12) | 2.4 | SP-12-style sampling drum machine | open, GPL-3.0 |
 | [Baud Girl FM-1+VA](https://baudgirl.com/work/FM-1+VA) | 101 | the stock FM sound plus a virtual-analog engine and a 64-step sequencer | closed (free) |
 | Groove OS | – | 8-track groovebox | closed (paid) |
 
-All of them install over USB with no tools to open the case. To go back, use M-VAVE's updater or the installer's "Return to official V15". The same chip is in the **SMK-37 Pro** keyboard, and ports for it have started to appear (Snoop37, X0X37, FoMni37, Baud Girl SMK-37+VA).
+All of them install over USB with no tools to open the case. To go back, use M-VAVE's updater or the installer's "Return to official V15". The same chip is in the **SMK-37 Pro** keyboard, which now has its own ports (Snoop37, X0X37, FoMni37, OberVave, Speak37, Baud Girl SMK-37+VA). See them all in [the timeline](timeline.html).
 
 ---
 
